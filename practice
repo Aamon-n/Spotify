@@ -1,0 +1,262 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyO62dcvN1yZ0TW0D9vrcTc2",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Aamon-n/Spotify/blob/main/practice\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 13,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ls61UuGIQ9rn",
+        "outputId": "8d604135-b649-4463-df10-eb83cae6e388"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "my\n",
+            "ndiaEcon\n",
+            "India\n"
+          ]
+        }
+      ],
+      "source": [
+        "country = \"IndiaEconomy\"\n",
+        "print(country[-2:])\n",
+        "country = \"IndiaEconomy\"\n",
+        "print(country[1:-3])\n",
+        "country = \"IndiaEconomy\"\n",
+        "print(country[-0:5])"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "inflation = [4.5 , 5.1, 6.7, 8, 10, 6.3, 6.8]\n",
+        "print(inflation[-2:4])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1DYV30IQRAVA",
+        "outputId": "a7c7a4a3-a0ea-4a4b-f000-9a8dd919ac9b"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "gdp_growth = [3, 4, 5.1, 6.8, 7,4, 6.8]\n",
+        "post_covid = gdp_growth[4:]\n",
+        "print(post_covid)\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "i4Ppeu0aRA1h",
+        "outputId": "7b4888a0-bde9-4882-be2c-9fee618be063"
+      },
+      "execution_count": 14,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[7, 4, 6.8]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "text = \"economoics\"\n",
+        "for ch in text:\n",
+        "  print(ch)\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rD3cGCewRBth",
+        "outputId": "82d6047c-89d1-4c7a-cde4-f031717e03ae"
+      },
+      "execution_count": 17,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "e\n",
+            "c\n",
+            "o\n",
+            "n\n",
+            "o\n",
+            "m\n",
+            "o\n",
+            "i\n",
+            "c\n",
+            "s\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "text = \"economoics\"\n",
+        "for ch in text:\n",
+        "print(ch)\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 106
+        },
+        "id": "jGmQrKHwRB4x",
+        "outputId": "494aefd8-9a57-45e5-b607-4c98ab255f9b"
+      },
+      "execution_count": 18,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "IndentationError",
+          "evalue": "expected an indented block after 'for' statement on line 2 (ipython-input-4195879547.py, line 3)",
+          "traceback": [
+            "\u001b[0;36m  File \u001b[0;32m\"/tmp/ipython-input-4195879547.py\"\u001b[0;36m, line \u001b[0;32m3\u001b[0m\n\u001b[0;31m    print(ch)\u001b[0m\n\u001b[0m    ^\u001b[0m\n\u001b[0;31mIndentationError\u001b[0m\u001b[0;31m:\u001b[0m expected an indented block after 'for' statement on line 2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "word = \"tenzin\"\n",
+        "for t in range(len(word)):\n",
+        "  print(word[t])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Aet1cfwuRCIQ",
+        "outputId": "cfe98f5b-2590-4082-9daa-40c7c16afff6"
+      },
+      "execution_count": 20,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "t\n",
+            "e\n",
+            "n\n",
+            "z\n",
+            "i\n",
+            "n\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "term = \"Inflation\"\n",
+        "count = 0\n",
+        "for ch in term:\n",
+        "  if ch in \"aeiouAEIOU\":\n",
+        "    count += 1\n",
+        "\n",
+        "print(count)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jgMENZekRCRR",
+        "outputId": "e9b15a32-7580-4116-ea84-aa6680411e62"
+      },
+      "execution_count": 27,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "B3YjmgwpRCay"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n"
+      ],
+      "metadata": {
+        "id": "kpFYWMHfRC0A"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
